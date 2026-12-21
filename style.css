@@ -1,0 +1,84 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    margin: 0;
+}
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+input, button, select {
+    padding: 10px;
+    font-size: 14px;
+}
+
+button {
+    cursor: pointer;
+}
+
+.board {
+    display: flex;
+    gap: 16px;
+}
+
+.column {
+    padding: 14px;
+    width: 33.33%;
+    min-height: 360px;
+    border: 1px solid currentColor;
+}
+
+.dropzone {
+    min-height: 280px;
+}
+
+.card {
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid currentColor;
+    cursor: move;
+}
+
+.card-actions {
+    display: flex;
+    gap: 6px;
+    margin-top: 10px;
+}
+
+.card.High {
+    border-left: 6px solid red;
+    background: pink;
+}
+
+.card.Medium {
+    border-left: 6px solid orange;
+    background: yellow;
+}
+
+.card.Low {
+    border-left: 6px solid green;
+    background: lightgreen;
+}
+
+.column.drag-over {
+    outline: 2px dashed black;
+    background: gray;
+}
+
+@media (max-width: 700px) {
+    .board {
+        flex-direction: column;
+    }
+
+    .column {
+        width: 100%;
+    }
+}

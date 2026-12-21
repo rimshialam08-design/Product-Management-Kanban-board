@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 id="appTitle">Product Management</h1>
+
+    <div class="controls">
+        <input id="itemName" type="text" placeholder="Enter Name">
+        <select id="itemTag"></select>
+        <button type="button" onclick="addItem()">Add</button>
+        <input id="search" type="text" placeholder="Search..." oninput="render()">
+    </div>
+
+    <div class="board">
+        <div class="column" ondragover="allowDrop(event)" ondrop="drop(event, 'col1')">
+            <h2 id="col1Title">Column 1</h2>
+            <div id="col1" class="dropzone"></div>
+        </div>
+
+        <div class="column" ondragover="allowDrop(event)" ondrop="drop(event, 'col2')">
+            <h2 id="col2Title">Column 2</h2>
+            <div id="col2" class="dropzone"></div>
+        </div>
+
+        <div class="column" ondragover="allowDrop(event)" ondrop="drop(event, 'col3')">
+            <h2 id="col3Title">Column 3</h2>
+            <div id="col3" class="dropzone"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
